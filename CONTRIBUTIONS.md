@@ -6,17 +6,22 @@ Contributions to projects I don't maintain.
 
 | Project | Contribution | Since |
 | --- | --- | --- |
+| [suse-edge/charts](https://github.com/suse-edge/charts) | metal3: [the Ironic CA gets a new key at every renewal, and the BMO loses Ironic for every host](https://github.com/suse-edge/charts/issues/263), [ironic-basic-auth changes at every render without cluster access](https://github.com/suse-edge/charts/issues/265) (issues) | 2026-11 |
+| [terraform-provider-netbox-bgp](https://github.com/ffddorf/terraform-provider-netbox-bgp) | [One Terraform provider for NetBox plugins, with netbox-bgp as a folder](https://github.com/ffddorf/terraform-provider-netbox-bgp/issues/97) (proposal) | 2026-11 |
 | [beerjson](https://github.com/beerjson/beerjson) | [3.1: vessel diameters, foundation volume, and four more water ions](https://github.com/beerjson/beerjson/issues/277), [3.1: wort clarity and krausen handling on the fermentation procedure](https://github.com/beerjson/beerjson/issues/279) (issues) | 2026-11 |
 | [OpenStack Ironic](https://opendev.org/openstack/ironic) | [Add checksum verification to the Redfish firmware interface update](https://review.opendev.org/c/openstack/ironic/+/1008281) (fixes [bug 2162823](https://bugs.launchpad.net/ironic/+bug/2162823)) | 2026-10 |
 | [MCP specification](https://github.com/modelcontextprotocol/modelcontextprotocol) | [Lost-response retry on a mutating `tools/call`: HTTP idempotency prior art, and a retry-identity SEP to co-draft](https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3394#issuecomment-5868148848) (discussion) | 2026-09 |
 | [photoview](https://github.com/photoview/photoview) | [Configure the periodic scan interval from the environment](https://github.com/photoview/photoview/pull/1493) | 2026-09 |
 | [libinjectionrs](https://github.com/saarw/libinjectionrs) | [Differential test against the C library, and the four fixes it surfaces](https://github.com/saarw/libinjectionrs/pull/1) | 2026-09 |
-| [typify](https://github.com/oxidecomputer/typify) | [Preserve multi-type `type` unions when a schema has subschemas](https://github.com/oxidecomputer/typify/pull/1001) | 2026-04 |
 
 ## Done
 
 | Project | Contribution | Date |
 | --- | --- | --- |
+| [openapi.tools](https://github.com/apisyouwonthate/openapi.tools) | [Update Barbacane for 1.0](https://github.com/apisyouwonthate/openapi.tools/pull/889) | 2026-12 |
+| [ironic-image](https://github.com/metal3-io/ironic-image) | [Fix watchmedo patterns for Secret volumes and watchdog 7](https://github.com/metal3-io/ironic-image/pull/1330) (fixes [#1329](https://github.com/metal3-io/ironic-image/issues/1329)) | 2026-11 |
+| [serde-saphyr](https://github.com/bourumir-wyngs/serde-saphyr) | [Duplicate-key check ignores `underscored_numbers_as_strings`: `1000` and `1_000` collide](https://github.com/bourumir-wyngs/serde-saphyr/issues/278) (issue, fixed) | 2026-11 |
+| [typify](https://github.com/oxidecomputer/typify) | [Preserve multi-type `type` unions when a schema has subschemas](https://github.com/oxidecomputer/typify/pull/1001) (closed, deferred to typify2) | 2026-11 |
 | [serde-saphyr](https://github.com/bourumir-wyngs/serde-saphyr) | [Infer signed `.nan` spellings as strings during implicit inference](https://github.com/bourumir-wyngs/serde-saphyr/pull/272) | 2026-11 |
 | [serde-saphyr](https://github.com/bourumir-wyngs/serde-saphyr) | Untyped scalar resolution: [leading-zero decimals](https://github.com/bourumir-wyngs/serde-saphyr/issues/225), [upper-case radix prefixes](https://github.com/bourumir-wyngs/serde-saphyr/issues/266), [null-like mapping keys](https://github.com/bourumir-wyngs/serde-saphyr/issues/267), [signed `.nan`](https://github.com/bourumir-wyngs/serde-saphyr/issues/271) (issues, fixed) | 2026-11 |
 | [libinjection](https://github.com/libinjection/libinjection) | [Out-of-bounds read in `htmlencode_startswith` on input ending in an incomplete HTML entity](https://github.com/libinjection/libinjection/issues/90) (issue, fixed) | 2026-11 |
